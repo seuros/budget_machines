@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.2](https://github.com/seuros/budget_machines/compare/budget-machines-v0.6.1...budget-machines-v0.6.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([7eef8c4](https://github.com/seuros/budget_machines/commit/7eef8c49f8cdd49dccad6476de694a072f3a4ff3))
+
 ## [0.6.1](https://github.com/seuros/budget_machines/compare/budget-machines-v0.6.0...budget-machines-v0.6.1) (2026-11-16)
 
 
